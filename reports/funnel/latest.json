@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "kind": "daily_funnel",
-  "generated_at": "2026-12-05T14:39:30.122Z",
+  "generated_at": "2026-12-05T20:21:53.871Z",
   "published_threads_measured": 5,
   "stages": {
     "threads_root_views": 2350,
