@@ -1,0 +1,2 @@
+{"schema_version":1,"event_id":"opp_ddc9df49d04f","product_key":"coupang:7204672617","detected_at":"2027-01-01T01:55:57.849Z","kind":"price_change","evidence":{"previous_krw":54100,"current_krw":153600}}
+{"schema_version":1,"event_id":"opp_750697655fb7","product_key":"coupang:7802570930","detected_at":"2027-01-01T01:55:57.850Z","kind":"price_change","evidence":{"previous_krw":98100,"current_krw":99000}}
